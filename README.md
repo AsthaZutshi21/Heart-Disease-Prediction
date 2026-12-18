@@ -2,7 +2,7 @@
 
 A machine learning project that predicts whether a person is at risk of heart disease based on health and clinical parameters. The trained model is served through a simple web app so that anyone can enter values and get a prediction instantly.
 
-> **Live demo:** [Add your deployed app link here]
+> **Live demo:** http://localhost:8501/
 
 ## Problem Statement
 
