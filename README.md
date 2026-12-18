@@ -25,14 +25,6 @@ Typical features include age, sex, chest pain type, resting blood pressure, chol
 4. **Evaluation:** measured accuracy, precision, recall, and F1-score on a held-out test set.
 5. **Deployment:** saved the trained model (`heart_disease_model.pkl`) and built a web app (`app.py`) for predictions.
 
-## Results
-
-| Metric    | Score |
-|-----------|-------|
-| Accuracy  | XX%   |
-| Precision | XX%   |
-| Recall    | XX%   |
-| F1-score  | XX%   |
 
 ## Project Structure
 
@@ -87,4 +79,4 @@ This project is for educational purposes only and is not a medical diagnostic to
 
 **Astha Zutshi**
 BCA (AI & Data Science) student, Graphic Era Deemed to be University
-[LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/astha-zutshi-3468302b3) | [GitHub](https://github.com/your-username)
