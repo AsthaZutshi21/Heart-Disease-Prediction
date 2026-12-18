@@ -79,4 +79,4 @@ This project is for educational purposes only and is not a medical diagnostic to
 
 **Astha Zutshi**
 BCA (AI & Data Science) student, Graphic Era Deemed to be University
-[LinkedIn](https://www.linkedin.com/in/astha-zutshi-3468302b3) | [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/astha-zutshi-3468302b3) | [GitHub](https://github.com/AsthaZutshi21/)
