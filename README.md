@@ -62,7 +62,7 @@ Typical features include age, sex, chest pain type, resting blood pressure, chol
    streamlit run app.py
    ```
 
-4. Open the link shown in the terminal (usually `http://localhost:8501`).
+4. Open the link shown in the terminal (usually http://localhost:8501/).
 
 ## Future Improvements
 
