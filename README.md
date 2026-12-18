@@ -11,7 +11,7 @@ Heart disease is one of the leading causes of death worldwide, and early detecti
 ## Dataset
 
 - **File:** `heart.csv`
-- **Source:** [Add the dataset source/link, e.g. Kaggle or UCI]
+- **Source:** (https://www.kaggle.com/datasets/arezaei81/heartcsv)
 - **Size:** [N] records and [N] features
 - **Target:** whether the patient has heart disease (1) or not (0)
 
